@@ -1,0 +1,63 @@
+## 1️⃣ Clone the repository (first time)
+
+If they don’t have the project yet, they run:
+
+```bash
+git clone https://github.com/MohammedRedwan/AI-Powered-Inventory.git
+```
+
+* This creates a folder named `AI-Powered-Inventory` with all your code.
+* They then go into the project folder:
+
+```bash
+cd AI-Powered-Inventory
+```
+
+---
+
+## 2️⃣ Set up Python environment
+
+To match your project setup, they should create a virtual environment and install dependencies:
+
+```bash
+python3 -m venv env       # create virtual environment
+source env/bin/activate   # Mac/Linux
+pip install -r requirements.txt
+```
+
+> ⚠️ Make sure you have a `requirements.txt` in your repo listing all needed packages (`fastapi`, `uvicorn`, `pymongo`, etc.)
+
+---
+
+## 3️⃣ Pull latest updates (after repo exists locally)
+
+Whenever you or someone else pushes new changes, they just need to run:
+
+```bash
+git pull
+```
+
+* This downloads the latest code from GitHub.
+* They can now continue working with the latest version.
+
+---
+
+## 4️⃣ After making changes
+
+Your friends will do the usual Git workflow:
+
+```bash
+git add .                     # stage changes
+git commit -m "Describe change"   # commit
+git push                      # send changes to GitHub
+```
+
+---
+
+💡 Tip: Everyone should **pull first** before starting work, so there are no conflicts.
+
+---
+
+If you want, I can make a **mini “cheat sheet” for you and your team** with all Git commands you’ll need for this project. It’ll save a lot of confusion.
+
+Do you want me to do that?
